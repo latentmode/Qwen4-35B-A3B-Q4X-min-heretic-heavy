@@ -1,0 +1,25 @@
+{
+  "runtime": "Flint 0.2.0",
+  "runtime_engine_sha256": {
+    "host-step.metallib": "dc7d6916fbae274bdcff3f3dcf16838a777ae6772f2457c926d839f13833967d",
+    "splash.metallib": "14f13a8f55af7c86e57cc698c6d7bcc425ac9489b66bb5115b8a54e335658b98",
+    "splash": "66541651299d2f7bf34c358d6f7b585fe75a97a9bfd8343139a28e0d3ec682dd"
+  },
+  "max_memory": "35G",
+  "temperature": 0.0,
+  "reasoning_effort": "none",
+  "completion_cap_tokens": 8192,
+  "macOS": "27.0",
+  "python_version": "3.14.7",
+  "dataset": "oMLX bundled HumanEval, 164 items",
+  "dataset_sha256": "a9e7d97ea3d65976949ff2addf9fcb5a37ce2fb9e0d630289eeff3993beacfac",
+  "system_prompt": "none supplied by the evaluation client",
+  "drafter": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "preregistered_utc": "2026-12-10T10:03:00.683029+00:00",
+  "research_question": "Can direct code generation improve the full-strength checkpoint on HumanEval relative to its previously observed high-effort greedy score?",
+  "arms": [
+    "candidate (full-strength 1.0)",
+    "baseline (normal Q4X-min)"
+  ],
+  "design": "One greedy generation per task per arm, all 164 tasks in pinned dataset order. Fresh local server for each arm. Same prompts, 8192-token output cap, sandbox, and clean and strict extraction used for the original high-effort results. No retries or answer replacement. API request reasoning_effort=none is the sole intentional inference setting change. High-effort results are retained regardless of outcome."
+}

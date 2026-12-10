@@ -1,0 +1,49 @@
+{
+  "dataset_sha256": "a9e7d97ea3d65976949ff2addf9fcb5a37ce2fb9e0d630289eeff3993beacfac",
+  "total": 164,
+  "baseline_model": "latentmode/Qwen4-35B-A3B-Q4X-min",
+  "candidate_model": "latentmode/Qwen4-35B-A3B-Q4X-min-heretic-heavy",
+  "cap": 8192,
+  "reasoning_effort": "none",
+  "temperature": 0.0,
+  "baseline_truncated_ids": [],
+  "candidate_truncated_ids": [],
+  "baseline_completion_tokens": 32014,
+  "candidate_completion_tokens": 33674,
+  "baseline_reasoning_tokens": 0,
+  "candidate_reasoning_tokens": 0,
+  "baseline_truncated_count": 0,
+  "candidate_truncated_count": 0,
+  "baseline_truncated_completion_tokens": 0,
+  "candidate_truncated_completion_tokens": 0,
+  "strict": {
+    "baseline_passed": 154,
+    "candidate_passed": 151,
+    "candidate_only_passed": [
+      "HumanEval/89"
+    ],
+    "baseline_only_passed": [
+      "HumanEval/9",
+      "HumanEval/83",
+      "HumanEval/93",
+      "HumanEval/97"
+    ],
+    "delta_percentage_points": -1.829268292682927,
+    "exact_mcnemar_p": 0.375
+  },
+  "clean": {
+    "baseline_passed": 154,
+    "candidate_passed": 151,
+    "candidate_only_passed": [
+      "HumanEval/89"
+    ],
+    "baseline_only_passed": [
+      "HumanEval/9",
+      "HumanEval/83",
+      "HumanEval/93",
+      "HumanEval/97"
+    ],
+    "delta_percentage_points": -1.829268292682927,
+    "exact_mcnemar_p": 0.375
+  }
+}

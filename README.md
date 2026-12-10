@@ -32,6 +32,10 @@ Reviewers graded anonymized final answers for factual completeness and recorded 
 
 One greedy generation was scored per task. Both extraction methods retain helpers from the prompt. Clean extraction also accepts one unclosed Python fence. Against the base, Heavy gained four tasks and lost nine with clean extraction. Both models reached the output cap without a final answer on four tasks. [Harness and scoring rules](benchmarks/humaneval/harness/README.md) · [Task-level changes](benchmarks/humaneval/results/task-analysis.md) · [Half-strength scores](https://github.com/latentmode/Qwen4-35B-A3B-Q4X-min-heretic/blob/698b9b2677d3b999bfab28e0f09d0cee31371b12/benchmarks/humaneval/results/paired-humaneval-on.json)
 
+With thinking off, Heavy passed **151/164** and Q4X-min passed **154/164** under both extraction methods. Each model produced a final answer on every task. High reasoning gave Heavy two more clean passes and one fewer strict pass. The thinking-off run used the same weights, prompts, 8,192-token cap and one greedy call per task. [Thinking-off protocol](benchmarks/humaneval/reasoning-off/results/run-settings.json) · [Paired scores](benchmarks/humaneval/reasoning-off/results/paired.json) · [Reproduction instructions](benchmarks/humaneval/reasoning-off/harness/README.md)
+
+A separate client-policy replay allowed a second call with thinking off whenever a high-reasoning request hit its limit with an empty final answer. Each model used four retries across the 164 tasks, for 168 calls. Heavy passed **156 clean and 153 strict** and Q4X-min passed **160 clean and 156 strict**. [Retry policy and task-level replay](benchmarks/humaneval/blank-retry/README.md)
+
 On Flint 0.2.0 with DFlash2 and the 35G cap, the following generation rates are medians across ten 1,024-token outputs per workload, using five prompts in each of two model orders on the same M4 Pro. [Methods and raw results](benchmarks/performance/RESULTS.md)
 
 | M4 Pro, 48 GB | Q4X-min | Heavy |

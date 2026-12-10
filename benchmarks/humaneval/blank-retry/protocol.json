@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-12-10T10:08:56.876389+00:00",
+  "scope": "Secondary replay of a fixed client-side fallback policy, declared before reading any direct-answer scores or outcomes.",
+  "first_request": {
+    "reasoning_effort": "high",
+    "max_tokens": 8192,
+    "temperature": 0
+  },
+  "fallback_trigger": {
+    "finish_reason": "length",
+    "empty_final_text_after_strip": true
+  },
+  "fallback_request": {
+    "reasoning_effort": "none",
+    "max_tokens": 8192,
+    "temperature": 0
+  },
+  "selection": "Always use the second response when the first satisfied the trigger, regardless of outcome. Never inspect tests to route. All 164 tasks and both normal and Heavy use identical policy. Use the archived high run and fresh direct generation with matching prompt, dataset and weights to replay the policy, with a maximum of two calls. Report clean/strict, call count and generated-token totals separately from single-call HumanEval pass@1."
+}

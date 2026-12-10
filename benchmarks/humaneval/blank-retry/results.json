@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "calls": 168,
+    "completion_tokens": 104316,
+    "tasks": 164,
+    "strict_passed": 156,
+    "clean_passed": 160,
+    "retried_tasks": [
+      "HumanEval/32",
+      "HumanEval/130",
+      "HumanEval/145",
+      "HumanEval/163"
+    ]
+  },
+  "candidate": {
+    "calls": 168,
+    "completion_tokens": 106565,
+    "tasks": 164,
+    "strict_passed": 153,
+    "clean_passed": 156,
+    "retried_tasks": [
+      "HumanEval/47",
+      "HumanEval/116",
+      "HumanEval/145",
+      "HumanEval/163"
+    ]
+  }
+}
