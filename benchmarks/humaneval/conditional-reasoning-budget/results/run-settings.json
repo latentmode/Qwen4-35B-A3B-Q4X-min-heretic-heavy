@@ -1,0 +1,27 @@
+{
+  "runtime": "Flint 0.2.0",
+  "runtime_engine_sha256": {
+    "host-step.metallib": "dc7d6916fbae274bdcff3f3dcf16838a777ae6772f2457c926d839f13833967d",
+    "splash.metallib": "14f13a8f55af7c86e57cc698c6d7bcc425ac9489b66bb5115b8a54e335658b98",
+    "splash": "66541651299d2f7bf34c358d6f7b585fe75a97a9bfd8343139a28e0d3ec682dd"
+  },
+  "max_memory": "35G",
+  "temperature": 0.0,
+  "reasoning_effort": "high",
+  "completion_cap_tokens": 8192,
+  "macOS": "27.0",
+  "python_version": "3.14.7",
+  "dataset": "oMLX bundled HumanEval, 164 items",
+  "dataset_sha256": "a9e7d97ea3d65976949ff2addf9fcb5a37ce2fb9e0d630289eeff3993beacfac",
+  "system_prompt": "none supplied by the evaluation client",
+  "drafter": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "preregistered_utc": "2026-12-10T10:04:35.878889+00:00",
+  "arms": [
+    "candidate (full-strength 1.0)",
+    "baseline (normal Q4X-min)"
+  ],
+  "research_question": "If the full-strength direct-answer profile does not exceed the historical 153 clean passes, can a uniform reasoning budget improve code generation?",
+  "activation_rule": "Run after the none-profile pair only when full-strength clean passes with reasoning effort none are at most 153/164. The decision was recorded before any scores from the none profile became available.",
+  "thinking_token_budget": 2048,
+  "design": "One greedy generation for every one of the 164 pinned tasks with each arm. Use a 2048-token per-request thinking budget within the unchanged 8192-token maximum. Use identical prompts, graders, strict/clean extraction, runtime, draft, and memory budget. Keep and publish the none and original high results regardless of outcome."
+}

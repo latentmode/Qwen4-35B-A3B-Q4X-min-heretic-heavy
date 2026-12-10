@@ -1,0 +1,82 @@
+{
+  "dataset_sha256": "a9e7d97ea3d65976949ff2addf9fcb5a37ce2fb9e0d630289eeff3993beacfac",
+  "total_tasks": 164,
+  "original": "high effort, 8192 total output tokens",
+  "follow_up": "high effort, 2048 thinking tokens within 8192 total output tokens",
+  "arms": {
+    "candidate": {
+      "model": "latentmode/Qwen4-35B-A3B-Q4X-min-heretic-heavy",
+      "original_length_cutoffs": 4,
+      "follow_up_length_cutoffs": 0,
+      "strict": {
+        "original_passes": 150,
+        "follow_up_passes": 153,
+        "gained_tasks": [
+          "HumanEval/47",
+          "HumanEval/76",
+          "HumanEval/93",
+          "HumanEval/116",
+          "HumanEval/125",
+          "HumanEval/133",
+          "HumanEval/157",
+          "HumanEval/163"
+        ],
+        "lost_tasks": [
+          "HumanEval/1",
+          "HumanEval/10",
+          "HumanEval/81",
+          "HumanEval/114",
+          "HumanEval/132"
+        ]
+      },
+      "clean": {
+        "original_passes": 153,
+        "follow_up_passes": 155,
+        "gained_tasks": [
+          "HumanEval/47",
+          "HumanEval/93",
+          "HumanEval/116",
+          "HumanEval/133",
+          "HumanEval/163"
+        ],
+        "lost_tasks": [
+          "HumanEval/10",
+          "HumanEval/81",
+          "HumanEval/132"
+        ]
+      }
+    },
+    "baseline": {
+      "model": "latentmode/Qwen4-35B-A3B-Q4X-min",
+      "original_length_cutoffs": 4,
+      "follow_up_length_cutoffs": 0,
+      "strict": {
+        "original_passes": 154,
+        "follow_up_passes": 153,
+        "gained_tasks": [
+          "HumanEval/130",
+          "HumanEval/163"
+        ],
+        "lost_tasks": [
+          "HumanEval/36",
+          "HumanEval/116",
+          "HumanEval/158"
+        ]
+      },
+      "clean": {
+        "original_passes": 158,
+        "follow_up_passes": 158,
+        "gained_tasks": [
+          "HumanEval/32",
+          "HumanEval/130",
+          "HumanEval/163"
+        ],
+        "lost_tasks": [
+          "HumanEval/36",
+          "HumanEval/116",
+          "HumanEval/158"
+        ]
+      }
+    }
+  }
+}
